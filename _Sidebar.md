@@ -1,0 +1,7 @@
+- [Home](../wiki)
+- [Instructions](../wiki/Instructions)
+  - [Requirements](../wiki/Instructions#requirements)
+  - [Normal mode](../wiki/Instructions#normal-mode)
+  - [Experimental mode](../wiki/Instructions#experimental-mode)
+- [Frequently Asked Questions](../wiki/Frequently-Asked-Questions)
+- [Troubleshooting](../wiki/Troubleshooting)
