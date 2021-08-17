@@ -1,3 +1,8 @@
+| [![en-US](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/us.png)](../wiki) | [![es-ES](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/es.png)](../wiki/Home-es-ES) |
+|:---:|:---:|
+
+***
+
 - [Home](../wiki)
 - [Instructions](../wiki/Instructions)
   - [Requirements](../wiki/Instructions#requirements)
